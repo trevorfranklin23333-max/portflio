@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>PABLO — Video Edits That Move</title>
+<meta name="description" content="Pablo is a freelance video editor creating short-form and long-form content. Premiere Pro, After Effects and CapCut edits for Shorts, Reels and TikTok.">
+<meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a href="#home" class="brand">
+    <img class="avatar" data-avatar src="profile.png" alt="Pablo">
+    <span class="brand-name">PABLO<span class="tilde">~</span></span>
+  </a>
+  <a href="#contact" class="status"><i class="live"></i>notzpablo<span aria-hidden="true">↗</span></a>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="tabs-in" id="tabs">
+    <a href="#home" data-s="home">Home</a>
+    <a href="#work" data-s="work">Edits</a>
+    <a href="#feedback" data-s="feedback">Reviews</a>
+    <a href="#about" data-s="about">About</a>
+    <a href="#services" data-s="services">Pricing</a>
+    <a href="#contact" data-s="contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="meta rise" style="--d:0s"><span>pablo~ video editor</span><span>available 2026</span></div>
+    <h1 class="display rise" style="--d:.1s">Edits that <span>move.</span></h1>
+    <div class="live-row rise" style="--d:.25s"><span class="badge"><i class="live"></i>Live</span><span class="muted">independent video editor</span></div>
+    <p class="headline rise" style="--d:.32s">I cut videos that hook &amp; <b>hold</b>, frame by frame.</p>
+    <p class="muted lead rise" style="--d:.4s">Premiere Pro and After Effects, with cinematic color, sound design and retention-first pacing. Quick turnaround and clear comms.</p>
+    <div class="row rise" style="--d:.5s">
+      <a href="#work" class="pill ghost">Watch my edits <span aria-hidden="true">↘</span></a>
+      <a href="#contact" class="pill metal">Discord: notzpablo</a>
+    </div>
+  </section>
+
+  <!-- EDITS -->
+  <section class="block" id="work">
+    <p class="kicker">selected work/</p>
+    <h2 class="serif">My edits</h2>
+    <div class="car-head">
+      <span class="mono muted">CURATED ARCHIVE</span>
+      <span class="mono count" id="count">01 / 04</span>
+      <div class="bar"><i id="barfill"></i></div>
+      <div class="arrows">
+        <button id="prev" type="button" aria-label="Previous edit">←</button>
+        <button id="next" type="button" aria-label="Next edit">→</button>
+      </div>
+    </div>
+    <div class="track" id="track">
+      <article class="slide">
+        <div class="frame"><video src="projects/premiere-text-commentary.mp4#t=0.5" muted loop controls playsinline preload="metadata"></video></div>
+        <div class="cap"><h3>Text commentary edit</h3><p class="mono muted">Premiere Pro · Short-form</p></div>
+      </article>
+      <article class="slide">
+        <div class="frame"><video src="projects/ae-premiere.mp4#t=0.5" muted loop controls playsinline preload="metadata"></video></div>
+        <div class="cap"><h3>Combined edit</h3><p class="mono muted">Premiere Pro + After Effects</p></div>
+      </article>
+      <article class="slide">
+        <div class="frame"><video src="projects/ae-wholesome.mp4#t=0.5" muted loop controls playsinline preload="metadata"></video></div>
+        <div class="cap"><h3>Wholesome edit</h3><p class="mono muted">After Effects · Motion</p></div>
+      </article>
+      <article class="slide">
+        <div class="frame"><video src="projects/capcut-commentary.mp4#t=0.5" muted loop controls playsinline preload="metadata"></video></div>
+        <div class="cap"><h3>Commentary edit</h3><p class="mono muted">CapCut · Fast short-form</p></div>
+      </article>
+    </div>
+    <p class="muted note">More projects available on request. I share them in DM only.</p>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="block" id="feedback">
+    <p class="kicker">clients/</p>
+    <h2 class="serif">Client feedback</h2>
+    <div class="quotes">
+      <blockquote><span class="q">&ldquo;</span><p>Pablo has made my edit so fast and best true editor.</p><footer><b>Client</b><span class="mono muted">Short-form editing</span></footer></blockquote>
+      <blockquote><span class="q">&ldquo;</span><p>Great communication and quick delivery. Pablo understood the style I wanted and made the whole process smooth.</p><footer><b>Client</b><span class="mono muted">Communication</span></footer></blockquote>
+      <blockquote><span class="q">&ldquo;</span><p>The attention to detail is impressive. The sound design, transitions and overall quality made the video look much more professional.</p><footer><b>Client</b><span class="mono muted">Quality</span></footer></blockquote>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block" id="about">
+    <p class="kicker">profile/</p>
+    <h2 class="serif">The editor</h2>
+
+    <div class="crest">
+      <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+      <div class="crest-top"><span class="chip">PROFILE · 01</span><span class="mono muted">independent editor</span></div>
+      <img class="crest-img" data-avatar src="profile.png" alt="Pablo">
+      <div class="crest-foot"><h3>PABLO<span class="tilde">~</span></h3><p class="mono muted">VIDEO EDITOR · STORYTELLER</p></div>
+    </div>
+
+    <div class="stats" id="stats">
+      <div><b class="grad" data-count="14" data-suffix="M+">0</b><span class="mono muted">Views generated</span></div>
+      <div><b class="grad" data-count="3" data-suffix="+">0</b><span class="mono muted">Faceless channels edited</span></div>
+      <div><b data-count="50" data-suffix="+">0</b><span class="mono muted">Projects edited</span></div>
+      <div><b data-count="24" data-suffix="h">0</b><span class="mono muted">Average turnaround</span></div>
+    </div>
+
+    <h3 class="sub">Toolkit</h3>
+    <div class="tools">
+      <div class="tool">
+        <svg class="logo-i" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#00005B"/><rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#9999FF" stroke-width="2"/><text x="32" y="43" text-anchor="middle" font-family="Plus Jakarta Sans,Arial" font-weight="700" font-size="30" fill="#9999FF">Pr</text></svg>
+        <span class="tag mono">Primary</span><h4>Premiere Pro</h4><p class="muted">Cuts, sound design and color.</p>
+      </div>
+      <div class="tool">
+        <svg class="logo-i" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#00005B"/><rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#D291FF" stroke-width="2"/><text x="32" y="43" text-anchor="middle" font-family="Plus Jakarta Sans,Arial" font-weight="700" font-size="30" fill="#D291FF">Ae</text></svg>
+        <span class="tag mono">Motion</span><h4>After Effects</h4><p class="muted">Motion graphics and VFX.</p>
+      </div>
+      <div class="tool">
+        <svg class="logo-i" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#000"/><rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#fff" stroke-width="2"/><path d="M18 22l14 8-14 8z M34 22l14 8-14 8z" fill="#fff"/><path d="M16 44h32" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span class="tag mono">Fast</span><h4>CapCut</h4><p class="muted">Quick short-form turnarounds.</p>
+      </div>
+    </div>
+
+    <h3 class="sub">Process</h3>
+    <div class="steps">
+      <div class="step"><i>01</i><h4>Brief</h4><p class="muted">You drop the raw footage and the vibe. I ask the awkward questions: who's it for, what's the one feeling, what's the kill-shot.</p></div>
+      <div class="step"><i>02</i><h4>First cut</h4><p class="muted">Within 24 hours you get a v1. Beat-synced, paced for retention, no music dropped yet. We check the bones.</p></div>
+      <div class="step"><i>03</i><h4>Polish</h4><p class="muted">Color, sound and motion detail. Revisions until it feels right, then final delivery.</p></div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="block" id="services">
+    <p class="kicker">pricing/</p>
+    <h2 class="serif">Simple pricing</h2>
+    <div class="prices">
+      <div class="price-card"><div><h3>Premiere Pro</h3><p class="muted">Clean cuts, sound design and color for short-form with a cinematic finish.</p></div><p class="amt">$15<small class="mono muted">per video</small></p></div>
+      <div class="price-card"><div><h3>After Effects</h3><p class="muted">Motion graphics, animated captions and visual effects layered into your content.</p></div><p class="amt">$15<small class="mono muted">per video</small></p></div>
+      <div class="price-card"><div><h3>CapCut</h3><p class="muted">Fast, punchy short-form with strong hooks and captions.</p></div><p class="amt">$12<small class="mono muted">per video</small></p></div>
+      <div class="price-card"><div><h3>Long-form</h3><p class="muted">Silence trims, b-roll layering, sound design, smooth chapters and cinematic color.</p></div><p class="amt">Let's talk<small class="mono muted">custom quote</small></p></div>
+    </div>
+    <p class="muted note">Prices are a starting point. Final quote depends on video length and complexity.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <p class="kicker">questions/</p>
+    <h2 class="serif">Good to know</h2>
+    <div class="faq">
+      <details open><summary>What if I don't hear back within 24 hours?</summary><p class="muted">If you emailed me and haven't seen a reply in 24 hours, please message me on Discord: <b>notzpablo</b>. Discord is the fastest way to reach me.</p></details>
+      <details><summary>Can I see more of your work?</summary><p class="muted">Yes. I have more projects and I share them in DM only. Message me on Discord or email.</p></details>
+      <details><summary>How fast do you deliver?</summary><p class="muted">The first cut usually arrives within 24 hours. Longer videos depend on length.</p></details>
+      <details><summary>How is pricing decided?</summary><p class="muted">Short-form is a fixed price per video by tool. Long-form and special requests get a custom quote.</p></details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block contact" id="contact">
+    <p class="kicker">available 2026 · discord first/</p>
+    <h2 class="serif big">Let's create together</h2>
+    <button class="mega" id="copyBtn" type="button"><span id="copyText">Discord · notzpablo</span><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z" fill="currentColor"/></svg></button>
+    <p class="muted tap">Tap to copy my Discord username.</p>
+    <div class="lines">
+      <p><span class="mono muted">Email · Backup</span><a href="mailto:trevorfranklin23333@gmail.com">trevorfranklin23333@gmail.com</a></p>
+      <p><span class="mono muted">Reply time</span>Within 24 hours. No reply on email? Message me on Discord.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <img class="avatar big" data-avatar src="profile.png" alt="Pablo">
+    <p class="serif">P~.</p>
+    <p class="muted">Edited &amp; delivered by Pablo</p>
+    <a href="#home" class="pill ghost">Back to top</a>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
